@@ -1,3 +1,17 @@
 Welcome to the Columbus Italian Club AV wiki!
 
-The following pages will describe all of the audio/visual and technology aspects of the Columbus Italian Club, and will explain how to use them.  
+## Getting Started
+
+1. [Overview](Overview)
+
+## Usage
+2. [Turning the Audio System On / Off](power)
+3. [Clubhouse Main TV and Audio](clubhouse-tv)
+4. [Back Room Main TV and Audio](backroom-tv)
+5. [Using The Wireless Microphone](wirelessmic)
+6. [Accessing the Club Wi-Fi](wifi)
+7. [Playing Music from a Personal Device](personal-device)
+8. [Routing Audio from Various Sources and Destinations](routing)
+
+## Troubleshooting
+9. [Troubleshooting](troubleshooting)
