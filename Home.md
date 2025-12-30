@@ -2,7 +2,7 @@ Welcome to the Columbus Italian Club AV wiki!
 
 ## Getting Started
 
-1. [Overview](Overview)
+1. [Audio Overview](Audio-Overview)
 
 ## Usage
 2. [Turning the Audio System On / Off](power)
