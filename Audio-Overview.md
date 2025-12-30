@@ -1,4 +1,4 @@
-The CIC audio system is illustrated in the figure below and has three AV domains including:
+The CIC audio system is illustrated in Figure 1 and has three AV domains including:
 1. The main clubhouse
 2. The back room
 3. The outdoor speakers 
