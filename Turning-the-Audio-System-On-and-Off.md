@@ -4,9 +4,9 @@ To turn on/off the audio system, users must flip two switches.  First, the Furma
 
 Second, turn on the crown amplifier at the north end of the main clubhouse which powers the front of house speakers and the overhead speakers in the drop ceiling of the main clubhouse.  
 
-First switch
+**Figure 2. First Switch**
 ![image](https://github.com/user-attachments/assets/be8390c6-d259-4cc9-8993-8818b4a5b6e0)
 
-Second switch
+**Figure 3. Second switch**
 ![image](https://github.com/user-attachments/assets/633adddc-aee9-4126-bfe6-ac2b8e85c6d3)
 
