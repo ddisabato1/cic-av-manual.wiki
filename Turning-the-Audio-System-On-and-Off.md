@@ -1,4 +1,4 @@
-## **All users are responsible for turning off the audio system when leaving the club unattended**
+_**All users are responsible for turning off the audio system when leaving the club unattended**_
 
 To turn on/off the audio system, users must flip two switches.  First, the Furman power sequence switch (shown below) located on the wall next to the hallway entrance to the bathrooms in the main clubhouse. 
 
