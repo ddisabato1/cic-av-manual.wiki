@@ -6,7 +6,7 @@ Welcome to the Columbus Italian Club AV wiki!
 
 ## Usage
 2. [Turning the Audio System On / Off](Turning-the-Audio-System-On-and-Off)
-3. [Using the iPad xAir mixer](clubhouse-tv)
+3. [Using the iPad xAir mixer](iPad mixers)
 6. [Accessing the Club Wi-Fi](Accessing-the-Club-Wifi)
 
 ## Troubleshooting
