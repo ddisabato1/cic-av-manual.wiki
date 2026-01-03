@@ -1,8 +1,10 @@
 _**All users are responsible for turning off the audio system when leaving the club unattended**_
 
-**Turning the system on:** Users must flip two switches.  First, the Furman power sequence switch (shown below) located on the wall next to the hallway entrance to the bathrooms in the main clubhouse. 
+**Turning the system on:** Users must flip two switches.
 
-Second, turn on the crown amplifier at the north end of the main clubhouse which powers the front of house speakers and the overhead speakers in the drop ceiling of the main clubhouse. 
+1. The Furman power sequence switch (shown below) located on the wall next to the hallway entrance to the bathrooms in the main clubhouse. 
+
+2. Turn on the crown amplifier at the north end of the main clubhouse which powers the front of house speakers and the overhead speakers in the drop ceiling of the main clubhouse. 
 
 **Turning the system off:** Perform the steps above in reverse order.
 
