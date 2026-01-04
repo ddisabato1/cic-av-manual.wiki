@@ -1,4 +1,4 @@
-To play audio from the main club TVs over the sound system.  Turn on the TV of interest, and control the volume in the iPad X-Air app as described in [Using the iPad xAir mixer](iPad-mixers). 
+To play audio from the main club TVs over the sound system, turn on the TV of interest, and control the volume in the iPad X-Air app as described in [Using the iPad xAir mixer](iPad-mixers). 
 >
 **NOTE: Only two TVs are configured as audio sources in the club sound system.**  The first being the main clubhouse TV located on the north end of the clubhouse.  The other bar TVs in the main clubhouse are NOT connected to the club sound system.  Audio outputs from these TVs can be controlled at each TV respectively.  
 >
