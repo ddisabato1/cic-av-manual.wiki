@@ -8,7 +8,7 @@ Figure 5 shows the X-air digital mixing interface.  Along the bottom from left t
 1. Main clubhouse TV (Stereo left/right inputs 1/2)
 2. CIC WiiM wireless AUX (Stereo left/right inputs 3/4)
 3. Main backroom TV (Stereo left/right inputs 5/6)
-4. Shure BLX-4 wireless microphone
+4. Shure BLX-4 wireless microphone (input 7) **NOTE: Only available upon request**
 
 ## Output domains
 Also shown in Figure 5, are the output mix domains indicated by the buttons on the right hand side of the screen including: 
