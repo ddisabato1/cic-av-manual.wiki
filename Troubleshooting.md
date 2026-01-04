@@ -10,4 +10,4 @@ Make sure you are connected to **CIC WiiM Mini** as the audio source as describe
 ## Contact for assistance
 If you need assistance using the sound system, please contact Daron DiSabato at via the contact information below:
 >
-Daron DiSabato|614-370-3131|daron.disabato@gmail.com
+Daron DiSabato | 614-370-3131 | daron.disabato@gmail.com
