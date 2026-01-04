@@ -17,5 +17,5 @@ Figure 5 shows the X-air digital mixing interface.  Along the bottom from left t
 > 
 **Figure 5. X-Air digital mixing interface**
 
-<img width="796" height="450" alt="image" src="https://github.com/user-attachments/assets/1a035603-6114-44ec-8517-fd0c44a8fb5b" />
+<img width="796" height="385" alt="image" src="https://github.com/user-attachments/assets/1a035603-6114-44ec-8517-fd0c44a8fb5b" />
 
