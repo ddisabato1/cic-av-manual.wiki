@@ -27,5 +27,5 @@ Also shown in Figure 5, are the output mix domains indicated by the buttons on t
 > 
 **Figure 5. X-Air digital mixing interface**
 
-<img width="2000" height="400" alt="image" src="https://github.com/user-attachments/assets/1a035603-6114-44ec-8517-fd0c44a8fb5b" />
+<img width="2000" height="350" alt="image" src="https://github.com/user-attachments/assets/1a035603-6114-44ec-8517-fd0c44a8fb5b" />
 
