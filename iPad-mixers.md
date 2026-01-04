@@ -11,7 +11,13 @@ Figure 5 shows the X-air digital mixing interface.  Along the bottom from left t
 4. Shure BLX-4 wireless microphone
 
 ## Output domains
-Also shown in Figure 5, are the 
+Also shown in Figure 5, are the output mix domains indicated by the buttons on the right hand side of the screen including: 
+
+1. MAIN - The main clubhouse speakers
+2. Bus 1 - The back room speakers
+3. Bus 2 - The outdoor speakers (**limited for use during bocce Mondays and by request only**)
+
+**NOTE:** By selecting MAIN, the level of the input faders controls the volume of signal sent to the MAIN output, or in this case the main clubhouse speakers. If the Bus 1 or Bus 2 output domain buttons are selected, then the volume levels of the input faders will determine the volume of the signal sent to those respective output domains.  
 ***
 
 **Figure 4. iPad Kiosk**
