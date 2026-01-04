@@ -6,3 +6,10 @@ Ensure that you are adjusting the input volume fader for the appropriate output 
 
 ## I am playing music from my phone but I don't hear it over the speakers
 Make sure you are connected to **CIC WiiM Mini** as the audio source as described in [Playing music from a phone](Wireless-aux)
+
+## Contact for assistance
+If you need assistance using the sound system, please contact Daron DiSabato at via the contact information below:
+>
+Daron DiSabato
+> 614-370-3131
+> daron.disabato@gmail.com
