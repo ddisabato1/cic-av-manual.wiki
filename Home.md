@@ -9,6 +9,7 @@ Welcome to the Columbus Italian Club AV wiki!
 3. [Using the iPad xAir mixer](iPad-mixers)
 4. [Playing music from a phone](Wireless-aux)
 5. [Playing audio from a club TV](TV-audio)
+6. [Using the wireless microphone](Wireless-microphone)
 
 ## Troubleshooting
-6. [Troubleshooting](troubleshooting)
+7. [Troubleshooting](troubleshooting)
