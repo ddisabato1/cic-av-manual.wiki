@@ -12,7 +12,7 @@ Figure 5 shows the X-air digital mixing interface.  Along the bottom from left t
 
 **Figure 4. iPad Kiosk**
 
-<img width="500" height="617" alt="image" src="https://github.com/user-attachments/assets/82f5f43e-3e2d-4da8-b6d3-18c5996a21ef" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/82f5f43e-3e2d-4da8-b6d3-18c5996a21ef" />
 
 > 
 **Figure 5. X-Air digital mixing interface**
