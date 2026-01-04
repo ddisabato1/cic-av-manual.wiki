@@ -1,0 +1,1 @@
+The wireless microphone is now only available upon request.  Please contact Joe Sparano, Dante Lovell, or Daron DiSabato if you wish to use the wireless microphone.  
