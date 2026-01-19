@@ -1,7 +1,7 @@
 ## iPad kiosk location
-There are two iPad mixer kiosks (Figure 4) used to adjust the source volumes for each mix domain. 
+There are two iPad mixer kiosks (Figure 3) used to adjust the source volumes for each mix domain. 
 
-The first iPad is located at the front of house at the north end of the main clubhouse above the crown amplifier. The second is located beneath the main TV in the back room on the TV stand (Figure 4)
+The first iPad is located at the front of house at the north end of the main clubhouse above the crown amplifier. The second is located beneath the main TV in the back room on the TV stand (Figure 3)
 
 ## Audio source inputs
 Figure 5 shows the X-air digital mixing interface.  Along the bottom from left to right are the input source faders. These control the volume of the individual sources being summed to the speaker outputs.  There are 4 individual audio input sources including: 
@@ -11,7 +11,7 @@ Figure 5 shows the X-air digital mixing interface.  Along the bottom from left t
 4. Shure BLX-4 wireless microphone (input 7) **NOTE: Only available upon request**
 
 ## Output domains
-Also shown in Figure 5, are the output mix domains indicated by the buttons on the right hand side of the screen including: 
+Also shown in Figure 4, are the output mix domains indicated by the buttons on the right hand side of the screen including: 
 
 1. MAIN - The main clubhouse speakers
 2. Bus 1 - The back room speakers
@@ -20,12 +20,12 @@ Also shown in Figure 5, are the output mix domains indicated by the buttons on t
 **NOTE:** By selecting MAIN, the level of the input faders controls the volume of signal sent to the MAIN output, or in this case the main clubhouse speakers. If the Bus 1 or Bus 2 output domain buttons are selected, then the volume levels of the input faders will determine the volume of the signal sent to those respective output domains.  
 ***
 
-**Figure 4. iPad Kiosk**
+**Figure 3. iPad Kiosk**
 
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/82f5f43e-3e2d-4da8-b6d3-18c5996a21ef" />
 
 > 
-**Figure 5. X-Air digital mixing interface**
+**Figure 4. X-Air digital mixing interface**
 
 <img width="1200" height="285" alt="image" src="https://github.com/user-attachments/assets/1a035603-6114-44ec-8517-fd0c44a8fb5b" />
 
