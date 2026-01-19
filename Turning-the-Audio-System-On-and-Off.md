@@ -1,12 +1,6 @@
 _**All users are responsible for turning off the audio system when leaving the club unattended**_
 
-**Turning the system on:** Users must flip two switches.
-
-1. The Furman power sequence switch in Figure 2, located on the wall next to the hallway entrance to the bathrooms in the main clubhouse. 
-
-2. Turn on the crown amplifier (Figure 3) at the north end of the main clubhouse which powers the front of house speakers and the overhead speakers in the drop ceiling of the main clubhouse. 
-
-**Turning the system off:** Perform the steps above in reverse order.
+**Turning the system on/off:** A single power switch, shown in Figure 2, controls the power for all the audio equipment in the clubhouse and back room.  It is located on the wall next to the hallway entrance to the bathrooms in the main clubhouse. 
 
 Continue to [Using the iPad xAir mixer](iPad-mixers) for an explanation of the iPad X-air mixing interface. 
 
