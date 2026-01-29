@@ -1,4 +1,4 @@
-## No sound coming from the speakers
+## No sound coming from either the clubhouse or back room
 Ensure that the system is powered on.  Follow the instructions in [Turning the Audio System On / Off](Turning-the-Audio-System-On-and-Off).
 
 ## The system is on, but I still don't hear any audio when I adjust the input faders 
