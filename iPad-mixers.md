@@ -11,6 +11,8 @@ Figure 5 shows the X-air digital mixing interface.  Along the bottom from left t
 4. Shure BLX-4 wireless microphone (input 7) **NOTE: Only available upon request**
 
 ## Output domains
+**_NOTE: Due to severe user ineptitude, output domains have been locked on each iPad kiosk. The clubhouse iPad now only controls volumes in the clubhouse and the back room iPad only controls volumes in the back room_**
+>
 Also shown in Figure 4, are the output mix domains indicated by the buttons on the right hand side of the screen including: 
 
 1. MAIN - The main clubhouse speakers
